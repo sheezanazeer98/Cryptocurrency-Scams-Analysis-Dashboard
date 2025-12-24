@@ -5,7 +5,7 @@
 [![Dataset](https://img.shields.io/badge/Dataset-Mendeley-blue)](https://data.mendeley.com/datasets/ffd5crf8mx/1)
 [![Transactions](https://img.shields.io/badge/Transactions-1,245-green)]()
 
-## 📊 Overview
+##  Overview
 
 This project presents a comprehensive analysis of cryptocurrency transactions to identify patterns distinguishing scam transactions from legitimate ones. The dashboard provides detailed insights into transaction characteristics, feature distributions, and actionable recommendations for fraud detection systems.
 
@@ -16,7 +16,7 @@ This project presents a comprehensive analysis of cryptocurrency transactions to
 - **Actionable Insights**: Clear recommendations for implementing fraud detection models
 - **Transparent Reporting**: Complete statistical breakdown for reproducibility
 
-## 📈 Executive Summary
+##  Executive Summary
 
 This dashboard analyzes **1,245 cryptocurrency transactions**, comprising **622 scam transactions (49.96%)** and **623 legitimate transactions (50.04%)**. The dataset demonstrates near-perfect balance, enabling robust comparative analysis. 
 
@@ -28,7 +28,7 @@ Overall transaction metrics reveal:
 
 Notably, the Action field matches the Is_Scam label with **100% consistency**, suggesting ground-truth alignment. Feature-level analysis reveals modest mean differences between scam and legitimate transactions, with weak linear correlations across all features. This indicates that effective scam detection requires sophisticated multi-feature pattern recognition rather than simple threshold-based approaches.
 
-## 🎯 Key Statistics
+##  Key Statistics
 
 | Metric | Value |
 |--------|-------|
@@ -84,7 +84,7 @@ The dataset contains the following features:
 | Transaction Velocity | 0.02 | 4.92 | 9.99 |
 | Exchange Rate | 1,020.38 | 30,821.74 | 59,998.98 |
 
-## 📊 Comparative Analysis: Scam vs Legit
+##  Comparative Analysis: Scam vs Legit
 
 | Metric | Legit (Is_Scam=0) | Scam (Is_Scam=1) | Delta (Scam − Legit) |
 |--------|-------------------|------------------|---------------------|
@@ -105,7 +105,7 @@ The dataset contains the following features:
 - **Weak Linear Correlations**: Single features show weak linear correlation with the scam label, necessitating multi-feature modeling approaches
 - **100% Action-Label Consistency**: The Action field perfectly matches the Is_Scam label, indicating high data quality
 
-## 💡 Key Insights
+##  Key Insights
 
 1. **Balanced Dataset**: Scam rate is approximately 50% (49.96%), indicating a balanced dataset ideal for machine learning model training
 
@@ -120,7 +120,7 @@ The dataset contains the following features:
 
 5. **Reward Distribution**: Reward is nearly evenly distributed and not strongly class-dependent
 
-## 🎯 Recommendations
+##  Recommendations
 
 ### For Model Development
 
@@ -154,7 +154,7 @@ The dataset contains the following features:
    - Verify labeling pipeline before training
    - Implement data validation checks
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 .
